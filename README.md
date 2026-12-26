@@ -1,6 +1,6 @@
 # Farras Zahran, portfolio
 
-A one-page portfolio in English and Indonesian, published at https://rebaihihu.github.io/porto-farras/
+A one-page portfolio in English and Indonesian, published at https://farras-zahran.my.id/
 
 The site is plain static files, with no build step and no dependencies.
 
