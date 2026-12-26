@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farras Zahran, CV</title>
+<link rel="canonical" href="https://rebaihihu.github.io/porto-farras/cv/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2322338f'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' text-anchor='middle' fill='%23fff'%3EFZ%3C/text%3E%3C/svg%3E">
+<style>
+:root { color-scheme: light; --ink: #131a45; --ground: #eceef1; --line: #b9bec9; --white: #fff; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 400 16px/1.5 system-ui, sans-serif; }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; max-width: 900px; margin: 0 auto; padding: 8px 16px; }
+h1 { margin: 0; font-size: 18px; font-weight: 600; }
+a { color: inherit; text-underline-offset: 4px; }
+header a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+header a:hover { text-decoration-thickness: 3px; }
+header a[download] { margin-left: auto; }
+header a[hidden] { display: none; }
+a:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+main { max-width: 900px; margin: 0 auto 40px; }
+.page { position: relative; border: 1px solid var(--line); background: var(--white); }
+.page + .page { margin-top: 16px; }
+.page img { display: block; width: 100%; height: auto; }
+/* Hotspots over the links printed in the page images. Positions are percentages of the
+   PDF page (595.32 x 841.92 pt); the 44px minimums grow away from any neighbouring link. */
+.spot { position: absolute; min-width: 44px; min-height: 44px; }
+.spot:hover { background: rgb(19 26 69 / .1); }
+.centred { transform: translate(-50%, -50%); }
+@media (max-width: 931px) {
+  header, main { max-width: none; }
+  .page { border-width: 1px 0; }
+}
+</style>
+</head>
+<body>
+<header>
+  <a id="back" href="../index.html">Back to portfolio</a>
+  <h1>Farras Zahran, CV</h1>
+  <a id="download" href="farras-zahran-cv.pdf" download>Download PDF</a>
+</header>
+<main lang="en">
+  <div class="page">
+    <img src="page-1.webp" width="1654" height="2339" fetchpriority="high" alt="CV page 1 of 2: profile, education and bachelor's thesis, followed by the start of the practical work at Pertamina Hulu Energi.">
+    <!-- email and WhatsApp grow upwards, LinkedIn grows downwards -->
+    <a class="spot" style="left:33.68%;width:19.05%;bottom:88.65%;height:1.69%" href="mailto:farrasbaihaqi7@gmail.com" aria-label="Email farrasbaihaqi7@gmail.com"></a>
+    <a class="spot" style="left:53.28%;width:13.04%;bottom:88.65%;height:1.69%" href="https://wa.me/6281310103653" target="_blank" rel="noopener" aria-label="WhatsApp +62 813 1010 3653"></a>
+    <a class="spot" style="left:50%;width:6.82%;top:11.35%;height:2.28%;transform:translateX(-50%)" href="https://www.linkedin.com/in/farras-zahran-5b342b249/" target="_blank" rel="noopener" aria-label="LinkedIn profile of Farras Zahran"></a>
+  </div>
+  <div class="page">
+    <img src="page-2.webp" width="1654" height="2339" alt="CV page 2 of 2: internship certificate link, Society of Petroleum Engineers role, three Indonesian Petroleum Association papers, certificates and skills.">
+    <a class="spot centred" style="left:22.31%;top:6.43%;width:4.25%;height:2.16%" href="https://drive.google.com/file/d/15jZ8EsAj2JI4E6rRtkOFTCLSDf77rbrK/view" target="_blank" rel="noopener" aria-label="Internship certificate"></a>
+    <a class="spot centred" style="left:22.31%;top:37.15%;width:4.25%;height:2.16%" href="https://drive.google.com/file/d/1Pewau42X9MYJnfqp-bUWkX03MOanSgrZ/view" target="_blank" rel="noopener" aria-label="Certificate for the May 2025 paper"></a>
+    <a class="spot centred" style="left:22.31%;top:55.36%;width:4.25%;height:2.21%" href="https://drive.google.com/file/d/1w60NyzXHpJCPtzHoI8aqVKROfeuOCUj4/view" target="_blank" rel="noopener" aria-label="Certificate for the May 2026 paper on fluid loss additives"></a>
+    <!-- grows upwards only, so it stays clear of the line below -->
+    <a class="spot" style="left:22.32%;width:4.26%;bottom:23.2%;height:2.81%;transform:translateX(-50%)" href="https://drive.google.com/file/d/1uZw6OBfLXFI2kJ-CXK2zAo_5VkQag__k/view" target="_blank" rel="noopener" aria-label="Certificate for the May 2026 paper on marginal pay zones"></a>
+  </div>
+</main>
+<script>
+// #id is the Indonesian portfolio's link: the bar speaks Indonesian and leads back there.
+// The CV itself (page images and their links) stays in English.
+const back = document.getElementById('back');
+const save = document.getElementById('download');
+const text = {
+  en: { back: 'Back to portfolio', download: 'Download PDF', href: '../index.html' },
+  id: { back: 'Kembali ke portofolio', download: 'Unduh PDF', href: '../id/index.html' },
+};
+function aim() {
+  const lang = location.hash === '#id' ? 'id' : 'en';
+  document.documentElement.lang = lang;
+  back.textContent = text[lang].back;
+  back.href = text[lang].href;
+  save.textContent = text[lang].download;
+}
+addEventListener('hashchange', aim);
+aim();
+</script>
+</body>
+</html>
